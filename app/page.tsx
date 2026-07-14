@@ -61,28 +61,8 @@ function AppStoreMark() {
 function PhoneMockups() {
   return (
     <div className="phones" aria-label="ButtMaxx app interface preview">
-      <div className="phone phone-back">
-        <div className="phone-bar" />
-        <div className="screen-label">TODAY&apos;S ROUTINE</div>
-        <h3>Build upper shape</h3>
-        <p className="phone-note">Focused by your baseline scan</p>
-        <div className="exercise-row"><span>01</span><b>Hip Thrust</b><em>4 × 10</em></div>
-        <div className="exercise-row"><span>02</span><b>Single-Leg RDL</b><em>3 × 12</em></div>
-        <div className="exercise-row"><span>03</span><b>Hip Abduction</b><em>3 × 15</em></div>
-        <div className="progress-line"><i /></div>
-        <small>Coach Ava adjusted this session to your equipment.</small>
-      </div>
-      <div className="phone phone-front">
-        <div className="phone-bar" />
-        <div className="screen-label">YOUR GLUTE ANALYSIS</div>
-        <div className="score-ring"><span>74</span><small>GLUTE SCORE</small></div>
-        <div className="heatmap-wrap">
-          <Image src="/assets/glute-heatmap-outline.png" alt="ButtMaxx glute focus heatmap illustration" fill sizes="260px" />
-          <i className="heat heat-a" /><i className="heat heat-b" />
-        </div>
-        <div className="focus-row"><span>Primary focus</span><strong>Side-glute fullness</strong></div>
-        <div className="focus-row"><span>Next check-in</span><strong>14 days</strong></div>
-      </div>
+      <div className="phone phone-back real-phone"><Image src="/assets/screenshots/routine.jpg" alt="ButtMaxx personalized daily glute workout screen" fill priority sizes="300px" /></div>
+      <div className="phone phone-front real-phone"><Image src="/assets/screenshots/analysis-score.jpg" alt="ButtMaxx clothes-on glute analysis score and focus areas" fill priority sizes="300px" /></div>
     </div>
   );
 }
@@ -190,21 +170,25 @@ export default function Home() {
           <div><span className="section-kicker">INSIDE THE APP</span><h2>Your glute plan,<br /><em>all in one place.</em></h2></div>
           <p>No spreadsheets. No guessing what to train. No rebuilding your week every time life changes.</p>
         </div>
-        <div className="screen-gallery">
+        <div className="screen-gallery real-screen-gallery">
           <article className="screen-card rose-card">
             <span>ANALYZE</span><h3>See what your plan sees.</h3>
-            <div className="mini-phone analysis-screen"><div className="mini-score">74<small>GLUTE SCORE</small></div><div className="zone-bars"><i style={{width:"82%"}}/><i style={{width:"64%"}}/><i style={{width:"72%"}}/></div><b>Primary · Side glute</b></div>
+            <div className="mini-phone screenshot-phone"><Image src="/assets/screenshots/analysis-score.jpg" alt="ButtMaxx Analysis screen showing a score of 77 and glute focus metrics" fill sizes="290px" /></div>
           </article>
           <article className="screen-card cream-card">
             <span>TRAIN</span><h3>Know exactly what comes next.</h3>
-            <div className="mini-phone routine-screen"><small>TUESDAY · UPPER SHAPE</small><h4>Today&apos;s workout</h4>{["Hip Thrust · 4×10","Single-Leg RDL · 3×12","Hip Abduction · 3×15"].map((x,i)=><p key={x}><i>{i+1}</i>{x}<b>›</b></p>)}</div>
+            <div className="mini-phone screenshot-phone"><Image src="/assets/screenshots/routine.jpg" alt="ButtMaxx routine screen with a personalized side-glute workout" fill sizes="290px" /></div>
           </article>
           <article className="screen-card sage-card">
-            <span>FUEL</span><h3>Make nutrition less complicated.</h3>
-            <div className="mini-phone nutrition-screen"><small>DAILY NUTRITION</small><div className="macro-ring">82<em>g</em><small>PROTEIN</small></div><div className="macro-row"><span>Calories<b>1,840</b></span><span>Carbs<b>205g</b></span><span>Fat<b>58g</b></span></div><button>Scan a meal</button></div>
+            <span>FOCUS</span><h3>See where your training goes.</h3>
+            <div className="mini-phone screenshot-phone"><Image src="/assets/screenshots/training-heatmap.jpg" alt="ButtMaxx training focus heatmap for upper shape, projection, side glute, and lower lift" fill sizes="290px" /></div>
+          </article>
+          <article className="screen-card impact-card">
+            <span>ADAPT</span><h3>Understand this week&apos;s emphasis.</h3>
+            <div className="mini-phone screenshot-phone"><Image src="/assets/screenshots/plan-impact.jpg" alt="ButtMaxx plan impact screen showing weekly training emphasis" fill sizes="290px" /></div>
           </article>
         </div>
-        <p className="preview-note">Interface previews are reconstructed from the current ButtMaxx Xcode project. Final App Store screenshots will be added after simulator capture.</p>
+        <p className="preview-note">Real ButtMaxx interface shown. Scan imagery is used with permission and remains subject to the app&apos;s clothes-on scan policy.</p>
       </section>
 
       <section className="coach-section">

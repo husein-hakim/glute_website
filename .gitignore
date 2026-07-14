@@ -40,3 +40,7 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# Original full-resolution source screenshots stay local; optimized web copies
+# are committed under public/assets/screenshots and website/assets/screenshots.
+/screenshots/

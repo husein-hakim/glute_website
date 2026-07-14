@@ -273,12 +273,10 @@ These are intentionally not invented:
 
 1. **Production domain:** the build currently assumes `https://buttmaxx.app` for canonical URLs, sitemap URLs, and schema. Replace if the final domain differs.
 2. **App Store URL / Apple app ID:** no listing exists yet. Replace the “Coming soon” CTA with the direct product URL at launch.
-3. **Privacy/support email:** the Xcode project currently displays `support@glutecoach.local`, which is not a production address. Add a real monitored email to the website privacy policy and app before submission.
-4. **Legal business identity and address:** add the developer or company’s formal details to the privacy policy where required.
-5. **Real screenshots:** the site currently uses interface reconstructions based on the Xcode source plus the real app icon and heatmap asset. Capture and add final simulator/device screenshots before launch.
-6. **Verified pricing/trial language:** do not mention a free trial or price until App Store Connect products are final.
-7. **Verified reviews and results:** replace no content with testimonials until real, permissioned, verifiable reviews are available.
-8. **OpenAI data controls:** consider explicitly setting `store: false` in Responses API calls and reviewing eligibility for Modified Abuse Monitoring or Zero Data Retention. Update the privacy policy if the implemented configuration changes.
+3. **Legal business identity and address:** add the developer or company’s formal details to the privacy policy where required.
+4. **Verified pricing/trial language:** do not mention a free trial or price until App Store Connect products are final.
+5. **Verified reviews and results:** add no testimonials until real, permissioned, verifiable reviews are available.
+6. **OpenAI data controls:** consider explicitly setting `store: false` in Responses API calls and reviewing eligibility for Modified Abuse Monitoring or Zero Data Retention. Update the privacy policy if the implemented configuration changes.
 
 ## 8. Measurement plan after launch
 
@@ -289,4 +287,3 @@ These are intentionally not invented:
 - Review queries after 28–42 days; expand pages that earn impressions before creating unrelated articles.
 - Run App Store Product Page Optimization tests on the first screenshot and subtitle, one variable at a time.
 - Reconcile Apple Search Ads keyword popularity with organic App Store impressions and conversion—not search popularity alone.
-
